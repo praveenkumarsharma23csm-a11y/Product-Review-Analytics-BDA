@@ -79,7 +79,7 @@ The project follows the workflow below:
 
 ---
 
-# 📸 18. Project Results and Screenshots
+#  Project Results and Screenshots
 
 ## 1. Dataset Loading
 ![Dataset Loading](screenshots/01_dataset.png)
@@ -87,20 +87,16 @@ The project follows the workflow below:
 ## 2. Data Preprocessing
 ![Data Preprocessing](screenshots/02_preprocessing.png)
 
-## 3. Hadoop HDFS Upload
-
-## 4. Hadoop MapReduce Output
+## 3. Hadoop MapReduce Output
 *(Executed locally using Python streaming: `mapper.py` | `sort` | `reducer.py`)*
 
 ![MapReduce Results](screenshots/04_mapreduce_output.png)
 
-## 5. Apache Hive Execution
-
-## 6. Machine Learning Evaluation
+## 4. Machine Learning Evaluation
 ![Machine Learning Results](screenshots/06_ml_evaluation.png)
 
-## 7. Streamlit Dashboard
+## 5. Streamlit Dashboard
 ![Streamlit Dashboard](screenshots/07_dashboard.png)
 
-## 8. Dashboard Visualizations
+## 6. Dashboard Visualizations
 ![Dashboard Charts](screenshots/08_dashboard_charts.png)
