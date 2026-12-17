@@ -75,3 +75,34 @@ The project follows the workflow below:
 2. **Data Preprocessing:** Remove unnecessary data, clean review text, and generate sentiment labels.
 3. **HDFS Storage:** Upload the cleaned dataset into Hadoop Distributed File System.
 4. **MapReduce Processing:**
+
+
+---
+
+# 📸 18. Project Results and Screenshots
+
+## 1. Dataset Loading
+![Dataset Loading](screenshots/01_dataset.png)
+
+## 2. Data Preprocessing
+![Data Preprocessing](screenshots/02_preprocessing.png)
+
+## 3. Hadoop HDFS Upload
+> *Not captured in this environment: Hadoop (`hdfs`) is not installed locally.*
+
+## 4. Hadoop MapReduce Output
+*(Executed locally using Python streaming: `mapper.py` | `sort` | `reducer.py`)*
+
+![MapReduce Results](screenshots/04_mapreduce_output.png)
+
+## 5. Apache Hive Execution
+> *Not captured in this environment: Apache Hive (`hive`) is not installed locally.*
+
+## 6. Machine Learning Evaluation
+![Machine Learning Results](screenshots/06_ml_evaluation.png)
+
+## 7. Streamlit Dashboard
+![Streamlit Dashboard](screenshots/07_dashboard.png)
+
+## 8. Dashboard Visualizations
+![Dashboard Charts](screenshots/08_dashboard_charts.png)
