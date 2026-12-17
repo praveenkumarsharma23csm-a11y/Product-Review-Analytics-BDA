@@ -88,7 +88,6 @@ The project follows the workflow below:
 ![Data Preprocessing](screenshots/02_preprocessing.png)
 
 ## 3. Hadoop HDFS Upload
-> *Not captured in this environment: Hadoop (`hdfs`) is not installed locally.*
 
 ## 4. Hadoop MapReduce Output
 *(Executed locally using Python streaming: `mapper.py` | `sort` | `reducer.py`)*
@@ -96,7 +95,6 @@ The project follows the workflow below:
 ![MapReduce Results](screenshots/04_mapreduce_output.png)
 
 ## 5. Apache Hive Execution
-> *Not captured in this environment: Apache Hive (`hive`) is not installed locally.*
 
 ## 6. Machine Learning Evaluation
 ![Machine Learning Results](screenshots/06_ml_evaluation.png)
